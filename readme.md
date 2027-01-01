@@ -1,7 +1,9 @@
 Spectral Force (PS1) – English Translation Patch V3
 Experience the original Spectral Force (1997) for PlayStation in English!
 This fan-made translation patch brings the classic Japanese strategy RPG to English-speaking players, including story dialogue, faction management, battle commands, menus, and cinematic subtitles.
-<img width="400" height="400" alt="image" src="https://ibb.co/PsnTrQrJ" />
+<p align="center">
+  <img src="https://i.ibb.co/0pSBntn1/Chat-GPT-Image-Jan-1-2027-02-26-51-PM.png" width="900">
+</p>
 ✨ Features
 - English story dialogue for all 40 factions.
 - All 17 ending scripts translated.
